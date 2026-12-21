@@ -15,3 +15,6 @@ show_todos()
 def delete_todo(index):
     if 0 <= index < len(todos):
         todos.pop(index)
+
+        def show_priority():
+    print("当前任务优先级：高")
