@@ -1,4 +1,4 @@
-todos = []
+todos = ["my"]
 
 def add_todo(task):
     todos.append(task)
