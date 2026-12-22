@@ -1,3 +1,4 @@
+#This is my todo app
 todos = ["my"]
 
 def add_todo(task):
